@@ -1,103 +1,34 @@
-<h1 align="center">Hi there, I'm Satyajit 👋</h1>
+## Hi, I'm Satyajit
 
-<p align="center">
-  <em>Full-Stack Developer & ML Enthusiast — building smart, scalable web applications</em>
-</p>
+I'm a software engineer in Bhubaneswar, India. I mostly write Python backends, and for the last year and a half a good part of my work has been putting LLMs into real products.
 
-<p align="center">
-  <a href="https://github.com/satyajitdipu">
-    <img src="https://komarev.com/ghpvc/?username=satyajitdipu&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
-  <a href="https://github.com/satyajitdipu?tab=followers">
-    <img src="https://img.shields.io/github/followers/satyajitdipu?label=Followers&style=flat&color=0e75b6" alt="Followers" />
-  </a>
-</p>
+Right now I work at **VirtualTx**, a healthcare SaaS platform for therapy providers. There I built a clinical goal generator on the Google Gemini API (data model, prompts, API and release), I look after our Form Builder from design to production, and I handle our Stripe and Authorize.net billing. Before that I spent about a year at **HyScaler** building a CRM and an HR system in Laravel, Vue.js and PostgreSQL.
 
----
+What I enjoy most is the part where you decide what the model should do and what plain code should do, then make the whole thing reliable enough to ship.
 
-## 🙋‍♂️ About Me
+### What I work with
 
-- 🔭 I'm currently working on **dynamic pricing systems** and **e-commerce platforms**
-- 🌱 I'm constantly learning **Cloud Infrastructure**, **LLMs**, and **advanced ML techniques**
-- 👯 I'm open to collaborate on **full-stack web projects** and **AI/ML applications**
-- 💬 Ask me about **Python**, **JavaScript/TypeScript**, **PHP/Laravel**, **Django**, or **React**
-- ⚡ Fun fact: I built an AI-powered image classifier that detects NSFW content using HuggingFace models
+- **Backend:** Python (FastAPI, Flask, Django), REST APIs, PostgreSQL, MySQL, Laravel, Node.js/Express
+- **AI:** Gemini API, prompt design, retrieval (BM25 + vector search), evaluation, Hugging Face models, computer vision
+- **Frontend:** React, Vue.js
+- **Infra:** AWS (EC2, S3, Secrets Manager), Docker, Git, Linux
 
----
+### Projects worth a look
 
-## 🛠️ Tech Stack
+| Project | What it is |
+|---|---|
+| [Grounded QA & Resume Matching](https://github.com/satyajitdipu/ranks-synthetic-doctor-resumes) | Answers questions about medical-college fees in English, Hindi or Bengali with citations. BM25 + hashed vectors with rank fusion, a guard that refuses instead of guessing, a 40-case evaluation and a fairness report for resume ranking. Pure Python, no GPU. |
+| [Iron Man Tool](https://github.com/satyajitdipu/A-Intelligence-Behind-Factory) | An operations platform for steel plants: production, quality, maintenance, energy, finance and HR, with AI analysis and a chat assistant on top of the plant's own data. Showcase repo. |
+| [AI Flare Stack Monitoring](https://github.com/satyajitdipu/AI-Flare-Stack-Monitoring) | Watches an industrial flare through a camera or video, detects flame and smoke frame by frame, scores risk and raises alarms. Showcase repo. |
+| [Vision Board](https://github.com/satyajitdipu/image-classification) | Upload an image to get its top five labels and an NSFW check from models running on your own server, plus a real-time shared whiteboard. React + TypeScript. |
+| [Vendor Management System](https://github.com/satyajitdipu/vendor_management) | Django REST API for vendors, purchase orders and vendor performance metrics. |
+| [Book Catalog API](https://github.com/satyajitdipu/Book-catalog) | Laravel API with auth, reviews, ratings, wishlists and admin moderation, with tests. |
+| [Dynamic Pricing API](https://github.com/satyajitdipu/Dynamic-pricing) | Express + Sequelize + PostgreSQL service that prices deliveries by zone, distance and item type. |
 
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+### Get in touch
 
-### Frameworks & Libraries
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire" />
-</p>
+- Email: satyajits101@gmail.com
+- LinkedIn: [satyajit-sahoo-backend](https://www.linkedin.com/in/satyajit-sahoo-backend)
+- Portfolio: [portfolio-sage-sigma-60.vercel.app](https://portfolio-sage-sigma-60.vercel.app)
 
-### AI / ML
-<p>
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [🤖 Image Classification](https://github.com/satyajitdipu/image-classification) | AI-powered web app with digital canvas, NSFW detection, image classification & caption generation | TypeScript · React · Python · HuggingFace · OpenCV |
-| [🌾 Crop Disease Detection](https://github.com/satyajitdipu/Crop_Remodelling_and_Disease_Detection) | ML model to detect crop diseases and recommend remedies in real-time | Python · Flask · Jupyter · Machine Learning |
-| [🏢 Vendor Management System](https://github.com/satyajitdipu/vendor_management) | Full-featured system for vendor profiles, purchase orders & data analytics | Python · Django |
-| [🛒 E-Commerce Platform](https://github.com/satyajitdipu/ecom-backend-frontend) | End-to-end e-commerce solution with product management and checkout flow | JavaScript |
-| [👥 HR Management](https://github.com/satyajitdipu/HR-management) | HR system for employee records, attendance, and payroll | PHP · Laravel · Blade |
-| [💬 Filament Chat](https://github.com/satyajitdipu/filamentChat) | Real-time chat application built with Laravel Filament | PHP · Laravel |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=satyajitdipu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyajitdipu&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=satyajitdipu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 📫 Get In Touch
-
-<p align="center">
-  <a href="https://github.com/satyajitdipu">
-    <img src="https://img.shields.io/badge/GitHub-satyajitdipu-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <em>Feel free to explore my repositories and reach out if you'd like to collaborate! 🚀</em>
-</p>
+I'm open to backend and GenAI engineering roles in Bengaluru, Hyderabad, Pune or remote.
